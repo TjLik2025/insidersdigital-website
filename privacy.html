@@ -50,7 +50,7 @@
   <main>
     <p class="page-eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 10 November 2026</p>
+    <p class="updated">Last updated: 15 December 2026</p>
     <div class="divider"></div>
     <p>This Privacy Policy applies to all apps and services developed and distributed by <strong>Insiders Digital Pty Ltd</strong> (ACN 698 801 151), Sydney, NSW, Australia, including <strong>Dark Verdict</strong> and <strong>Snowhaven Inn</strong>. By using our apps, you agree to the practices described in this policy.</p>
     <p>We collect as little as our apps can function with. We do not ask you to create an account, and we do not know your name. Section 6 sets out what each individual app collects, because they differ.</p>
@@ -63,7 +63,8 @@
       <li><strong>Crash and error reports</strong> — a technical description of a fault, including the type of device, the operating system version and the app version, so that we can fix it.</li>
       <li><strong>How features are used</strong> — anonymous records of which screens are opened and which actions are taken, so we can see where people get stuck.</li>
       <li><strong>Push notification tokens</strong> — where an app sends notifications, an anonymous token identifying your device so that we can deliver them. It is not linked to your name or email.</li>
-      <li><strong>Purchase information</strong> — where an app offers purchases, transactions are processed by Apple or Google. We never see your payment details.</li>
+      <li><strong>Purchase information</strong> — where an app offers purchases, transactions are processed by Apple or Google. We receive a record of what was bought, its price and when, through RevenueCat. We never see your payment details.</li>
+      <li><strong>Install attribution</strong> — for Snowhaven Inn, information that tells us whether an install came from one of our advertisements, and which one (see Singular in section 3).</li>
     </ul>
     <p>None of our apps offer user accounts. There is no registration, no login, no password and no cloud sync in any app we publish.</p>
 
@@ -72,7 +73,7 @@
     <ul>
       <li>Your name, postal address or phone number</li>
       <li>Your email address, unless you choose to email us for support</li>
-      <li>Your precise or approximate location</li>
+      <li>Your precise (GPS) location. Our analytics tool does not estimate your location; Singular may estimate an approximate location, such as your country, from your IP address (see section 3)</li>
       <li>Your contacts, photos, camera or microphone</li>
       <li>Your device's advertising identifier</li>
       <li>Any information used to build an advertising or marketing profile about you</li>
@@ -81,7 +82,7 @@
     <p>We do not sell personal information, and we do not share it with data brokers.</p>
 
     <h2>3. Third-Party Services</h2>
-    <p>Each of these providers processes data on our instructions under its own agreement with us. None of them is permitted to use your data for their own purposes.</p>
+    <p>Each of these providers processes data on our instructions under its own agreement with us. None of them is permitted to use your data for their own purposes. The one exception is the advertising networks described under Singular below, which receive the result of an ad measurement under their own terms. Some providers, including RevenueCat and Singular, are based in the United States, and data they receive may be processed there.</p>
     <table>
       <tr><th>Service</th><th>What it does</th><th>What it receives</th></tr>
       <tr>
@@ -91,8 +92,8 @@
       </tr>
       <tr>
         <td><strong>RevenueCat</strong><br><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></td>
-        <td>Manages subscription status</td>
-        <td>An anonymous identifier and your subscription state</td>
+        <td>Manages subscriptions and in-app purchases</td>
+        <td>An anonymous identifier created by the app, and your purchase history: what was bought, its price and currency, and when. No name, email or payment details.</td>
       </tr>
       <tr>
         <td><strong>PostHog</strong><br><em>Snowhaven Inn only</em></td>
@@ -103,6 +104,16 @@
         <td><strong>Sentry</strong><br><em>Snowhaven Inn only</em></td>
         <td>Crash and error reporting</td>
         <td>Crash reports, device model, operating system version and app version. We have disabled the sending of personal information, so IP addresses are not attached. Stored in the European Union.</td>
+      </tr>
+      <tr>
+        <td><strong>Singular</strong><br><em>Snowhaven Inn only, from version 1.2.0</em><br><a href="https://www.singular.net/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a></td>
+        <td>Measures which of our advertisements led to an install</td>
+        <td>A device identifier that is specific to our apps (Apple's identifier for vendors on iPhone; Google's App Set ID on Android), your IP address, device model, operating system and app version, install and session times, on Android the Google Play install referrer, a few in-game milestones (finishing the first chapter, a first purchase, returning the next day) and purchase amounts. It does <strong>not</strong> receive your device's advertising identifier. If you installed after seeing one of our ads, Singular tells the advertising network that ran it (for example Meta or TikTok) that an install or milestone happened, so the network can measure the ad. On iPhone this uses Apple's SKAdNetwork, which does not identify you.</td>
+      </tr>
+      <tr>
+        <td><strong>Google AdMob</strong><br><em>Snowhaven Inn only, from version 1.2.0</em></td>
+        <td>Advertising (not in use)</td>
+        <td>Nothing. Google's advertising software is included in the app but switched off: it is never started, shows no ads and collects no data. If we ever turn on ads, we will update this policy before that change is released.</td>
       </tr>
       <tr>
         <td><strong>Expo / EAS</strong></td>
@@ -122,6 +133,7 @@
       <li><strong>Crash reports</strong> are deleted automatically after 90 days.</li>
       <li><strong>Analytics events</strong> are retained for up to 12 months and then deleted.</li>
       <li><strong>Purchase records</strong> are kept as long as the law requires us to keep financial records.</li>
+      <li><strong>Attribution records</strong> (Singular) are kept only as long as we need them to measure our advertising, and then deleted under Singular's retention rules.</li>
       <li><strong>Support correspondence</strong> is retained only as long as necessary to resolve your issue.</li>
     </ul>
 
@@ -131,14 +143,19 @@
     <h2>6. What Each App Collects</h2>
 
     <h3>Snowhaven Inn</h3>
-    <p>No account is required. Your save file — your progress, the rooms you have restored, the notes you have found and your settings — is stored <strong>only on your device</strong>. We cannot see it, and we cannot recover it if you delete the app.</p>
-    <p>The app sends us:</p>
+    <p>No account is required. Your save file — your progress, the rooms you have restored, the notes you have found, your settings and your Embers — is stored <strong>only on your device</strong>. We cannot see it, and we cannot recover it if you delete the app. This includes Embers you have bought.</p>
+    <p>The app sends:</p>
     <ul>
       <li>anonymous records of how features are used, through PostHog, identified only by a random identifier generated on your device;</li>
       <li>crash and error reports, through Sentry;</li>
       <li>its version and platform when checking for an update.</li>
     </ul>
-    <p>The app does <strong>not</strong> contain advertising, does not use an advertising identifier, and currently contains no in-app purchases. If that changes, this policy will be updated before the change is released.</p>
+    <p>From version 1.2.0, the app also sends:</p>
+    <ul>
+      <li>when you buy something, a record of the purchase (what, price, currency and time) through Apple or Google and RevenueCat;</li>
+      <li>install attribution information, through Singular, as described in section 3.</li>
+    </ul>
+    <p>The app does <strong>not</strong> show advertising, does not use your device's advertising identifier, and does not track you across other companies' apps or websites. On iPhone it never asks for permission to track, because it does not track. From version 1.2.0 the app includes Google's advertising software, switched off and unused; if that changes, this policy will be updated before the change is released.</p>
 
     <h3>Dark Verdict</h3>
     <p>Dark Verdict has no user accounts. There is no registration, no login and no cloud sync. Your game progress — streak, rank, accusation history and settings — is stored <strong>only on your device</strong>.</p>
@@ -152,7 +169,7 @@
 
     <h2 id="data-deletion">7. Deleting Your Data</h2>
     <p>Because we hold no accounts, most of your data is yours to delete directly: <strong>deleting the app from your device removes your save file and all on-device data permanently</strong>. We cannot recover it, and neither can you.</p>
-    <p>For the anonymous server-side records described above — analytics and crash reports for Snowhaven Inn, solve records and push tokens for Dark Verdict — you can ask us to delete anything associated with your device. See our <a href="data-deletion.html">Data Deletion Request</a> page for how to do that and what to expect.</p>
+    <p>For the anonymous server-side records described above — analytics, crash reports, purchase records and attribution records for Snowhaven Inn, solve records and push tokens for Dark Verdict — you can ask us to delete anything associated with your device. See our <a href="data-deletion.html">Data Deletion Request</a> page for how to do that and what to expect.</p>
     <p>Because none of our apps have accounts, there is no account to close. Deleting the app and asking us to remove the device records leaves us holding nothing about you at all.</p>
 
     <h2>8. Children's Privacy</h2>
